@@ -1,0 +1,29 @@
+# Environment variables (contains credentials)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data
+data/*.json
+data/*.sqlite
+data/*.db
+
+# Cache
+.cache/
+cache/
+
+# OS
+.DS_Store
+Thumbs.db

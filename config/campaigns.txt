@@ -1,0 +1,5 @@
+# Add campaign IDs below, one per line
+# Example:
+# CAMPAIGN_001
+# CAMPAIGN_002
+# CAMPAIGN_003
